@@ -1,11 +1,14 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { respond, topics } from './knowledge.mjs'
+import { suggestQuestions } from './markov.mjs'
 
 const greeting = 'Olá, sou o assistente virtual da COMPSIM. Posso ajudar com simulações, treinamentos e nossos projetos.'
 export default function Assistant() {
   const [open, setOpen] = useState(false)
   const [messages, setMessages] = useState([])
   const [question, setQuestion] = useState('')
+  const [showSuggestions, setShowSuggestions] = useState(false)
+  const inputRef = useRef(null)
   const toggle = useRef(null)
   const title = useRef(null)
   const log = useRef(null)
@@ -40,6 +43,7 @@ export default function Assistant() {
     setQuestion('')
   }
 
+  const suggestions = showSuggestions ? suggestQuestions(question) : []
   const latestQuestion = messages.findLast(message => message.role === 'user')?.content
   const emailBody = latestQuestion ? 'Olá, equipe COMPSIM.\n\nMinha dúvida é:\n' + latestQuestion : 'Olá, equipe COMPSIM. Gostaria de conversar sobre um treinamento.'
 
@@ -73,8 +77,17 @@ export default function Assistant() {
         </div>
         <form className="assistant-form" onSubmit={event => { event.preventDefault(); ask(question) }}>
           <label htmlFor="chat-question">Sua pergunta</label>
-          <div><input id="chat-question" value={question} onChange={event => setQuestion(event.target.value)} maxLength={700} autoComplete="off" aria-describedby="chat-privacy" />
+          <div><input ref={inputRef} id="chat-question" value={question} onChange={event => { setQuestion(event.target.value); setShowSuggestions(true) }} maxLength={700} autoComplete="off" aria-describedby="chat-privacy" />
           <button disabled={!question.trim()}>Enviar</button></div>
+          {suggestions.length > 0 && <ul className="assistant-suggestions" aria-label="Sugestões de perguntas">
+            {suggestions.map(suggestion => <li key={suggestion}>
+              <button type="button" onClick={() => {
+                setQuestion(suggestion)
+                setShowSuggestions(false)
+                inputRef.current?.focus()
+              }}>{suggestion}</button>
+            </li>)}
+          </ul>}
           <p id="chat-privacy">A busca é feita neste navegador. O link de e-mail abre um rascunho para você revisar e enviar.</p>
         </form>
         <a className="assistant-email" href={'mailto:suporte@compsim.com.br?subject=' + encodeURIComponent('Contato pelo site COMPSIM') + '&body=' + encodeURIComponent(emailBody)}>Falar com a equipe por e-mail</a>

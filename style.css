@@ -154,3 +154,13 @@ footer { padding-bottom: 3rem; }
 }
 .experience-logo--acreditar { object-view-box: inset(35% 8% 35% 8%); }
 .experience-logo--integracao { object-view-box: inset(34% 3% 34% 3%); }
+.assistant-suggestions { display: grid; gap: .25rem; list-style: none; margin: .35rem 0; padding: 0; }
+.assistant-form .assistant-suggestions button {
+  min-height: 44px;
+  width: 100%;
+  padding: .35rem .6rem;
+  text-align: start;
+  background: var(--light);
+  color: var(--blue);
+  border: 1px solid var(--line);
+}
