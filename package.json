@@ -1,0 +1,19 @@
+{
+  "name": "compsim-site",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "preview": "vite preview",
+    "build:firebase-preview": "vite build --mode firebase-preview --outDir dist-firebase-preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  },
+  "private": true
+}

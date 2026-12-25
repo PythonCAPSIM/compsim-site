@@ -1,0 +1,16 @@
+{
+  "hosting": {
+    "public": "dist-firebase-preview",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+      }
+    ],
+    "redirects": [
+      { "source": "/docs/privacy", "destination": "/#privacidade", "type": 302 },
+      { "source": "/docs/terms", "destination": "/#termos-de-uso", "type": 302 }
+    ]
+  }
+}

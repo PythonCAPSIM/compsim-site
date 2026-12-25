@@ -1,0 +1,12 @@
+[
+  {
+    "pergunta": "Posso solicitar uma simulação sob medida?",
+    "variacoes": ["A COMPSIM cria simulações personalizadas?", "Vocês montam uma simulação para a minha empresa?"],
+    "resposta": "Sim. A COMPSIM desenvolve simulações sob medida com cenários, personagens e indicadores alinhados aos desafios e aos objetivos de aprendizagem do cliente."
+  },
+  {
+    "pergunta": "O que é um debrief?",
+    "variacoes": ["O que acontece depois da rodada?", "Como funciona o debrief?"],
+    "resposta": "O debrief é a discussão após a rodada. A equipe avalia o que influenciou os resultados, explica suas escolhas e identifica o que mudaria no plano da rodada seguinte."
+  }
+]
