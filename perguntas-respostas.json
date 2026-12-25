@@ -14,20 +14,13 @@
   "variacoes": [
     "Como funciona uma rodada de treinamento?",
     "Como funciona uma rodada na simulação empresarial?",
-    "O que a equipe faz durante uma rodada?"
-  ],
-  "resposta": "A equipe analisa o cenário, toma decisões e acompanha os resultados. No debrief, discute o que aconteceu e o que mudaria na próxima rodada."
-},
-  {
-  "pergunta": "Como funciona uma rodada de simulação?",
-  "variacoes": [
-    "O que acontece em uma rodada de simulação?",
     "O que a equipe faz durante uma rodada?",
+    "O que acontece em uma rodada de simulação?",
     "Quais são as etapas de uma rodada de simulação?"
   ],
   "resposta": "A equipe recebe um cenário, assume papéis e toma decisões com base nas informações disponíveis. Depois, analisa os efeitos das escolhas nos indicadores do negócio. No debrief, discute o que influenciou o resultado e o que mudaria na próxima rodada."
-},
-{
+  },
+  {
   "pergunta": "Como é criada uma simulação sob medida?",
   "variacoes": [
     "Dá para adaptar a simulação ao meu negócio?",
@@ -35,8 +28,8 @@
     "Posso usar um cenário do meu setor no treinamento?"
   ],
   "resposta": "A COMPSIM parte do desafio de gestão e dos objetivos de aprendizagem do cliente. A partir disso, pode adaptar o cenário, os papéis, as decisões e os indicadores que serão discutidos durante a atividade."
-},
-{
+  },
+  {
   "pergunta": "Como funciona o treinamento corporativo com simulação?",
   "variacoes": [
     "Qual é a dinâmica de um treinamento para empresas?",
@@ -44,8 +37,8 @@
     "O que os gestores fazem durante o treinamento?"
   ],
   "resposta": "Os participantes trabalham em equipe, analisam um cenário empresarial e tomam decisões. Em seguida, discutem os resultados e como suas escolhas afetam diferentes áreas da empresa. O objetivo do treinamento ajuda a definir o cenário e as decisões que serão trabalhadas."
-},
-{
+  },
+  {
   "pergunta": "Como a simulação pode ser usada em uma disciplina?",
   "variacoes": [
     "Vocês atendem professores de Administração?",
@@ -53,8 +46,8 @@
     "Como aplicar uma simulação empresarial em sala de aula?"
   ],
   "resposta": "A COMPSIM apoia a aplicação de simuladores em cursos de gestão. Os alunos podem gerir uma empresa simulada em equipes e relacionar decisões de estratégia, marketing, operações e finanças aos conceitos da disciplina."
-},
-{
+  },
+  {
   "pergunta": "O que é o simulador Capstone da Capsim?",
   "variacoes": [
     "Como funciona o Capstone?",
@@ -62,8 +55,8 @@
     "Para que serve o Capstone em Administração?"
   ],
   "resposta": "O Capstone é um simulador empresarial da Capsim. Nele, os participantes gerem uma empresa em equipe ao longo de várias rodadas, tomam decisões em diferentes áreas, analisam os resultados e ajustam a estratégia para a rodada seguinte."
-},
-{
+  },
+  {
   "pergunta": "É possível trabalhar previsão de vendas em uma simulação?",
   "variacoes": [
     "Como trabalhar previsão de demanda no treinamento?",
@@ -71,8 +64,8 @@
     "Dá para simular decisões de estoque e produção?"
   ],
   "resposta": "Sim. Um cenário pode pedir à equipe que estime a demanda e defina quanto produzir. No debrief, os participantes comparam a previsão com o resultado e discutem os efeitos da decisão sobre estoques, vendas e caixa."
-},
-{
+  },
+  {
   "pergunta": "Como a simulação ajuda na formação de líderes?",
   "variacoes": [
     "Vocês fazem treinamento de liderança com simulação?",
@@ -80,8 +73,8 @@
     "Dá para trabalhar integração entre áreas em um treinamento?"
   ],
   "resposta": "Uma simulação permite que os líderes pratiquem decisões que envolvem várias áreas. No debrief, eles podem discutir como alinhar prioridades, lidar com interesses diferentes e avaliar o impacto das escolhas sobre a equipe e o negócio."
-},
-{
+  },
+  {
   "pergunta": "Como solicito uma proposta de treinamento?",
   "variacoes": [
     "Quanto custa um treinamento para minha empresa?",
@@ -89,5 +82,5 @@
     "Com quem falo para contratar um treinamento?"
   ],
   "resposta": "Use o link de e-mail abaixo para falar com a equipe da COMPSIM. Informe o objetivo do treinamento, o perfil do público e o número aproximado de participantes para que a equipe possa avaliar a proposta."
-}
+  }
 ]
