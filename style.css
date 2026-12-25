@@ -164,3 +164,9 @@ footer { padding-bottom: 3rem; }
   color: var(--blue);
   border: 1px solid var(--line);
 }
+.analytics-settings { flex-basis: 100%; }
+.analytics-preferences { background: none; border: 0; padding: .35rem 0; color: var(--blue); font: inherit; text-decoration: underline; cursor: pointer; }
+.analytics-choice { position: fixed; z-index: 4; inset-inline-start: 1rem; inset-block-end: max(5rem, calc(env(safe-area-inset-bottom) + 4rem)); width: min(23rem, calc(100% - 2rem)); background: white; border: 1px solid var(--line); border-radius: .5rem; box-shadow: 0 .25rem 1rem #10243a22; padding: .9rem; }
+.analytics-actions { display: flex; gap: .5rem; margin-top: .65rem; }
+.analytics-actions button { min-height: 44px; padding: .35rem .75rem; background: white; color: var(--blue); border: 1px solid var(--line); border-radius: .3rem; font: inherit; cursor: pointer; }
+.analytics-actions button:last-child { background: var(--blue); color: white; }

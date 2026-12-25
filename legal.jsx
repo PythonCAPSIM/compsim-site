@@ -13,6 +13,10 @@ const documents = {
         'A COMPSIM coleta dados de nossos usuários, por meio de nossas interações e de nossos produtos. O fornecimento de alguns desses dados é feito diretamente, enquanto outros são obtidos durante coleta de dados, uso e experiências com nossos produtos e serviços. Os dados que coletamos dependem do contexto de suas interações com a COMPSIM e as opções que você determina, incluindo as suas configurações de privacidade e os produtos e recursos que você usa.',
         'Existem opções quando se trata do produto ou serviço que você usa e os dados que compartilha. Quando pedimos que forneça os seus dados pessoais, você pode recusar. Muitos dos nossos produtos exigem alguns dados pessoais para que o serviço seja oferecido. Caso você opte por não disponibilizar os dados necessários para o fornecimento de um produto ou recurso, você não poderá usar tal produto ou recurso.',
       ]],
+      ['Medição de visitas neste site', [
+        'Com sua autorização, este site usa o Google Analytics para medir visitas e interações. Você pode aceitar, recusar ou alterar sua escolha em Preferências de privacidade, no rodapé.',
+        'Os eventos de medição do assistente registram sua abertura e a seleção de sugestões, sem incluir o texto digitado na conversa.',
+      ]],
       ['Cookies', [
         'Cookies são arquivos de texto pequenos colocados em seu dispositivo para armazenar dados que podem ser lembrados por um servidor Web no domínio que colocou o cookie. Nós usamos cookies e tecnologias semelhantes para armazenar e respeitar suas preferências e configurações, permitir que você faça login, fornecer publicidade baseada em interesses, combater fraudes, analisar o desempenho de nossos produtos e atender a outras finalidades legítimas.',
         'Os aplicativos da COMPSIM usam identificadores adicionais como ID de anúncio no Windows descrito na seção ID de anúncio desta política de privacidade para finalidades semelhantes.',

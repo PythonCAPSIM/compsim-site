@@ -3,6 +3,8 @@ import { createRoot } from 'react-dom/client'
 import './style.css'
 import Assistant from './assistant.jsx'
 import LegalDocuments from './legal.jsx'
+import AnalyticsConsent from './AnalyticsConsent.jsx'
+import { trackEvent } from './analytics.mjs'
 
 const sections = [
   ['solucoes', 'Soluções'],
@@ -108,7 +110,7 @@ function App() {
           <h1 id="titulo">Simulações empresariais para desenvolver quem toma decisões</h1>
           <div>
             <p>A COMPSIM cria experiências de aprendizagem em que equipes assumem papéis, enfrentam desafios de gestão e analisam as consequências de suas decisões.</p>
-            <a className="button" href="#contato">Conversar sobre um treinamento</a>
+            <a className="button" href="#contato" onClick={() => trackEvent('contact_click')}>Conversar sobre um treinamento</a>
           </div>
         </section>
 
@@ -145,10 +147,10 @@ function App() {
             <h2>Nossos projetos</h2>
             <ul className="items">
               <li>
-                <h3><a href="https://www.capsim.com.br/">Capsim Brasil</a></h3>
+                <h3><a href="https://www.capsim.com.br/" onClick={() => trackEvent('project_click')}>Capsim Brasil</a></h3>
                 <p>Simuladores de negócios Capsim para ensino e treinamento.</p>
               </li>
-              <li><h3><a href="https://www.pinnaclemagazine.com.br/">Pinnacle Magazine</a></h3><p>Revista digital com acervo de artigos.</p></li>
+              <li><h3><a href="https://www.pinnaclemagazine.com.br/" onClick={() => trackEvent('project_click')}>Pinnacle Magazine</a></h3><p>Revista digital com acervo de artigos.</p></li>
             </ul>
           </div>
         </section>
@@ -157,8 +159,8 @@ function App() {
           <h2>Contato</h2>
           <address>
             <p>Conte-nos sobre sua equipe, turma ou programa de formação.</p>
-            <a href="mailto:suporte@compsim.com.br">suporte@compsim.com.br</a>
-            <a href="tel:+5511991611969">+55 (11) 99161-1969</a>
+            <a href="mailto:suporte@compsim.com.br" onClick={() => trackEvent('contact_click')}>suporte@compsim.com.br</a>
+            <a href="tel:+5511991611969" onClick={() => trackEvent('contact_click')}>+55 (11) 99161-1969</a>
           </address>
         </section>
       </main>
@@ -167,6 +169,7 @@ function App() {
         <div className="wrap footer">
           <div>COMPSIM Treinamento Ltda.<br />CNPJ 10.613.397/0001-40</div>
           <LegalDocuments />
+          <AnalyticsConsent />
         </div>
       </footer>
       <Assistant />

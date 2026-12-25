@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { respond, topics } from './knowledge.mjs'
 import { suggestQuestions } from './markov.mjs'
+import { trackEvent } from './analytics.mjs'
 
 const greeting = 'Olá, sou o assistente virtual da COMPSIM. Posso ajudar com simulações, treinamentos e nossos projetos.'
 export default function Assistant() {
@@ -20,6 +21,11 @@ export default function Assistant() {
   useEffect(() => {
     if (log.current) log.current.scrollTop = log.current.scrollHeight
   }, [messages, open])
+
+  function openAssistant() {
+    setOpen(true)
+    trackEvent('assistant_open')
+  }
 
   function close() {
     setOpen(false)
@@ -50,7 +56,7 @@ export default function Assistant() {
   return <aside className="assistant" aria-label="Atendimento COMPSIM" onKeyDown={event => {
     if (event.key === 'Escape' && open) close()
   }}>
-    <button ref={toggle} type="button" className="assistant-toggle" aria-expanded={open} aria-controls="compsim-chat" onClick={() => open ? close() : setOpen(true)}>
+    <button ref={toggle} type="button" className="assistant-toggle" aria-expanded={open} aria-controls="compsim-chat" onClick={() => open ? close() : openAssistant()}>
       {open ? 'Fechar assistente' : 'Conversar com a COMPSIM'}
     </button>
     <section className="assistant-panel" id="compsim-chat" hidden={!open} aria-labelledby="chat-title">
@@ -82,6 +88,7 @@ export default function Assistant() {
           {suggestions.length > 0 && <ul className="assistant-suggestions" aria-label="Sugestões de perguntas">
             {suggestions.map(suggestion => <li key={suggestion}>
               <button type="button" onClick={() => {
+                trackEvent('assistant_suggestion')
                 setQuestion(suggestion)
                 setShowSuggestions(false)
                 inputRef.current?.focus()
@@ -90,7 +97,7 @@ export default function Assistant() {
           </ul>}
           <p id="chat-privacy">A busca é feita neste navegador. O link de e-mail abre um rascunho para você revisar e enviar.</p>
         </form>
-        <a className="assistant-email" href={'mailto:suporte@compsim.com.br?subject=' + encodeURIComponent('Contato pelo site COMPSIM') + '&body=' + encodeURIComponent(emailBody)}>Falar com a equipe por e-mail</a>
+        <a className="assistant-email" onClick={() => trackEvent('contact_click')} href={'mailto:suporte@compsim.com.br?subject=' + encodeURIComponent('Contato pelo site COMPSIM') + '&body=' + encodeURIComponent(emailBody)}>Falar com a equipe por e-mail</a>
       </div>
     </section>
   </aside>
